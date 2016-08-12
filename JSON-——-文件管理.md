@@ -37,6 +37,6 @@ resource:[
         "type":"",
         "size":size
     },
-    {....}
+    {...}
 ]
 ````
