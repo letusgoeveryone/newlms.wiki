@@ -36,8 +36,8 @@ resource:[
             "downloadPath":""
         }],
         "filename":"filename",
-        "type":"",
-        "size":size
+        "type":"", //可选,加的话可以选着显示的图标
+        "size":size 
     },
     {...}
 ]
