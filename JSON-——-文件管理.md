@@ -1,0 +1,59 @@
+````js
+//教师页面传输的课程内容的JSON树的格式
+[
+    
+    {
+        "attributes":"1",
+        "checked":false,
+        "children":[
+            {
+                "attributes":"2",
+                "checked":false,
+                "children":[
+                    {
+                        "attributes":"",
+                        "checked":false,
+                        "children":[],
+                        "domId":"_easyui_tree_55",
+                        "id":3000,
+                        "state":"open",
+                        "target":null,
+                        "text":"第一节"
+                    },{
+                        "attributes":"",
+                        "checked":false,
+                        "children":[],
+                        "domId":"_easyui_tree_56",
+                        "id":4000,
+                        "state":"open",
+                        "target":null,
+                        "text":"第二节"
+                    }
+                ],
+                "domId":"_easyui_tree_54",
+                "id":2,
+                "state":"open",
+                "target":null,
+                "text":"第二章",
+                "resource":[]
+            }
+        ],
+        "domId":"_easyui_tree_53",
+        "id":2,
+        "state":"open",
+        "target":{
+            "attributes":"",
+            "checked":false,
+            "children":[],
+            "domId":"",
+            "id":0,
+            "state":"",
+            "target":null,
+            "text":"",
+            "resource":[]
+        },
+        "text":"第二部分"
+    }
+    ,{}
+]
+````
