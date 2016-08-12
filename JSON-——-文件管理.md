@@ -1,5 +1,6 @@
+
+**教师页面传输的课程内容的JSON树的格式**
 ````js
-//教师页面传输的课程内容的JSON树的格式
 [
     
     {
@@ -19,16 +20,7 @@
                         "state":"open",
                         "target":null,
                         "text":"第一节"
-                    },{
-                        "attributes":"",
-                        "checked":false,
-                        "children":[],
-                        "domId":"_easyui_tree_56",
-                        "id":4000,
-                        "state":"open",
-                        "target":null,
-                        "text":"第二节"
-                    }
+                    },{}
                 ],
                 "domId":"_easyui_tree_54",
                 "id":2,
@@ -55,5 +47,22 @@
         "text":"第二部分"
     }
     ,{}
+]
+````
+**resource的JSON结构**
+````js
+resource:[
+    {
+        "handle":[{
+            "status":0,
+            "flashPath":"",
+            "playPath":"",
+            "downloadPath":""
+        }],
+        "filename":"filename",
+        "type":"",
+        "size":size
+    },
+    {....}
 ]
 ````
