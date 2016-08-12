@@ -40,7 +40,28 @@
    * 返回课程内容目录树json
 
 *  `<%=path%>/student/stu_course` 
-   * 返回课程详情 一个参数选课id（scid）
+   * 返回课程详情
+   * 一个参数选课id（scid）
 
 *  `<%=path%>/student/stu_course_homework`
    * 返回返回作业列表 一个参数选课id（scid）
+
+*  `<%=path%>/student/dohomework`
+   * 返回某个作业详情
+   * 两个参数选课id和作业id（scid，homeworkid）
+
+*  `<%=path%>/student/homeworksubmit`
+   * 学生附件上传处理 这块比较复杂，需要结合那个flash控件上传 
+
+*  `<%=path%>/student/stuhwrefresh`
+   * 返回某个作业下面附件列表
+   * 两个参数选课id和作业id（scid，homeworkid）
+
+*  `<%=path%>/student/downattach`
+   * 下载某个作业下面的某一附件
+   * 三个参数选课id，作业id，附件名（scid，homeworkid，src）
+
+*  `<%=path%>/student/delattach`
+   * 删除某个作业下面的某一附件
+   * 三个参数选课id，作业id，附件名（scid，homeworkid，src）
+   * 返回删除状态：0出错 1成功
