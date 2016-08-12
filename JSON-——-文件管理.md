@@ -28,7 +28,7 @@
 resource:[
     {
         "handle":[{
-            "status":0,
+            "status":0,    //状态1 解析为可播放; 状态0 只可下载; 状态-1 可预览; 并且提取相应路径
             "flashPath":"",
             "playPath":"",
             "downloadPath":""
