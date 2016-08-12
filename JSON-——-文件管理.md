@@ -4,48 +4,21 @@
 [
     
     {
-        "attributes":"1",
-        "checked":false,
+        //省略...
+        "resource":[],
         "children":[
             {
-                "attributes":"2",
-                "checked":false,
+                //省略...
+                "resource":[],
                 "children":[
                     {
-                        "attributes":"",
-                        "checked":false,
-                        "children":[],
-                        "domId":"_easyui_tree_55",
-                        "id":3000,
-                        "state":"open",
-                        "target":null,
-                        "text":"第一节"
+                        //省略...
+                        "resource":[],
+                        "children":[]
                     },{}
-                ],
-                "domId":"_easyui_tree_54",
-                "id":2,
-                "state":"open",
-                "target":null,
-                "text":"第二章",
-                "resource":[]
+                ]
             }
-        ],
-        "domId":"_easyui_tree_53",
-        "id":2,
-        "state":"open",
-        "target":{
-            "attributes":"",
-            "checked":false,
-            "children":[],
-            "domId":"",
-            "id":0,
-            "state":"",
-            "target":null,
-            "text":"",
-            "resource":[]
-        },
-        "text":"第二部分",
-        "resource":[]
+        ]
     },
     {...}
 ]
