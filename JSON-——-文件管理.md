@@ -44,9 +44,10 @@
             "text":"",
             "resource":[]
         },
-        "text":"第二部分"
-    }
-    ,{}
+        "text":"第二部分",
+        "resource":[]
+    },
+    {...}
 ]
 ````
 **resource的JSON结构**
