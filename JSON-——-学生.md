@@ -4,7 +4,8 @@
 *  `<%=path%>/student/updatepersoninfo`
    * 更新 个人信息  
    * 七个参数姓名：身份证号码，年级，学院，性别，手机号，QQ号（name，idcard，grade，college，sex，telnum，qqnum）
-   * 返回修改状态：0修改失败 1修改成功
+   * 返回修改状态： 返回1 代表修改成功，失败返回失败原因
+
 
 *  `<%=path%>/student/updatepassword  ` 
    * 修改 密码 
