@@ -17,4 +17,10 @@ http://mdgj.byethost17.com/10002.gif
 看图说话，画质不好凑合看![](http://mdgj.byethost17.com/10002.gif)
 综上，建议按照今天说的：json文件只存目录结构 文件列表实时请求json读取（/student/courdir）
 
+
+
+关于数据库
+* dtd引用问题
+* 偶发的session is closed 问题
+* key-velue库
 暂时现总结到这了 后续会慢慢添加
