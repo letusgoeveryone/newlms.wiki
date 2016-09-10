@@ -22,5 +22,6 @@ http://mdgj.byethost17.com/10002.gif
 关于数据库
 * dtd引用问题
 * 偶发的session is closed 问题
-* key-velue库
+* key-value库用来存储系统配置
+
 暂时现总结到这了 后续会慢慢添加
