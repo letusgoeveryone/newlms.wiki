@@ -10,4 +10,6 @@
 * Chrome浏览器下课程资源里边 文件夹图标不正常；
 * 教师页面 课程内容板块 上传文件上下部分有大片空白；
 * 教师页面 课程内容板块 左侧树解析与学生页面解析得到数据不一样；
-![http://mdgj.byethost17.com/10001.gif](http://mdgj.byethost17.com/10001.gif)
+http://mdgj.byethost17.com/10001.gif
+![](http://mdgj.byethost17.com/10001.gif)
+
